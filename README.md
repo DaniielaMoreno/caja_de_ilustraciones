@@ -7,5 +7,8 @@ La caja de pan:
 
 El observador observando:
 
-<img width="244" height="244" alt="Bear ruminating" src="https://github.com/user-attachments/assets/7cb661f2-7a1c-40c7-a460-028a0842d8a9" />
+<img width="1280" height="1280" alt="Bear ruminating" src="https://github.com/user-attachments/assets/125318a0-2fc4-4b84-88c1-d73128f2799f" />
+
+
+
 
